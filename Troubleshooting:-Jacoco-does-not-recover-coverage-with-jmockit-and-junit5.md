@@ -1,11 +1,11 @@
 # Issue
 Looks like jacoco does not generate coverage report when used with jmockit and junit5
-´´´
+```
 --- jacoco-maven-plugin:0.8.5:report (prepare-agent) @ copy-commons ---
 Skipping JaCoCo execution due to missing execution data file.
-´´´
+```
 ### Maven
-´´´xml
+```xml
 (...)
 <properties>
    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -85,7 +85,7 @@ Skipping JaCoCo execution due to missing execution data file.
    (...)
 </build>
 (...)
-´´´
+```
 
 # Cause
 The problem resides into surefire javaagent definition necessary to use jmockit with junit5:
